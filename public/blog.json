@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "cover_photo": "https://i.ibb.co.com/rj6ZrfL/es6javascript.jpg",
+    "title": "Top 10 ES6 Features You Must Know",
+    "author_img": "https://i.ibb.co.com/SXH31FSg/avatar2.png",
+    "author": "Rakibul Hasan",
+    "posted_date": "Apr 1, 2024",
+    "reading_time": 5,
+    "hashtag": ["es6", "javascript", "coding"]
+  },
+  {
+    "id": 2,
+    "cover_photo": "https://i.ibb.co.com/XxBz2shb/javascript.png",
+    "title": "JavaScript Objects for Absolute Beginners: A Fun Introduction",
+    "author_img": "https://i.ibb.co.com/Gv9hQYw0/avatar1.png",
+    "author": "Anik Islam",
+    "posted_date": "Apr 2, 2024",
+    "reading_time": 8,
+    "hashtag": ["object", "javascript", "beginner"]
+  },
+  {
+    "id": 3,
+    "cover_photo": "https://i.ibb.co.com/rfMrWyKZ/react-2.webp",
+    "title": "Mastering React Hooks",
+    "author_img": "https://i.ibb.co.com/nqmS1Ddt/nusrat-jahan-author-img.png",
+    "author": "Nusrat Jahan",
+    "posted_date": "Apr 3, 2024",
+    "reading_time": 10,
+    "hashtag": ["react", "hooks", "frontend"]
+  },
+  {
+    "id": 4,
+    "cover_photo": "https://i.ibb.co.com/3mWN1Xcb/human.jpg",
+    "title": "Python Basics for Everyone",
+    "author_img": "https://i.ibb.co.com/B2PCFcYq/sayed-ahmed-autjor-img.jpg",
+    "author": "Sayed Ahmed",
+    "posted_date": "Apr 4, 2024",
+    "reading_time": 7,
+    "hashtag": ["python", "programming", "beginners"]
+  }
+]
