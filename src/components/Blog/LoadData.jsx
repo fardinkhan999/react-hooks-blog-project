@@ -8,7 +8,7 @@ export default function LoadData() {
   const [readTime, setReadTime] = useState(0)
 
   useEffect(() => {
-    fetch('blog.json')
+    fetch('./blog.json')
       .then(res => res.json())
       .then(data => setData(data))
   }, [])
